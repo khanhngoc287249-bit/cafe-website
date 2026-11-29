@@ -1,19 +1,37 @@
-# Cafe Website (`cafe-website`)
+# GÓC CÀ PHÊ NHỎ – WEBSITE QUÁN CÀ PHÊ
 
-Website tĩnh HTML5 giới thiệu quán cà phê, thực đơn, câu chuyện quán, thư viện ảnh/gợi ý và thông tin liên hệ, được phát triển và quản lý mã nguồn theo quy trình làm việc nhóm trên Git/GitHub
+## 1. Giới thiệu dự án
 
-## Cấu trúc trang chính
-- `index.html`: Trang chủ và thanh điều hướng chính
-- `about.html`: Câu chuyện quán
-- `menu.html` / `menu-items`: Danh sách đồ uống và món ăn
-- `gallery.html` / `gallery-tips`: Thư viện hình ảnh và gợi ý trải nghiệm
-- `contact.html`: Thông tin liên hệ, chân trang (`<footer>`) và khung giờ mở cửa
+Góc Cà Phê Nhỏ là dự án website giới thiệu quán cà phê, được xây dựng nhằm thực hành HTML, CSS và kỹ năng quản lý mã nguồn bằng Git, GitHub.
 
-## Quy trình quản lý mã nguồn và chất lượng
-- Làm việc theo nhánh tính năng và hợp nhất qua "Pull Request (PR)" kết hợp "Peer Review"
-- Thực hành xử lý "Merge Conflict" trên `contact.html` khi cập nhật giờ mở cửa
-- Thực hành khôi phục trạng thái an toàn bằng "`git revert`" khi phát sinh commit lỗi liên kết điều hướng
+Website cung cấp thông tin về quán, giới thiệu thực đơn, hình ảnh không gian quán và thông tin liên hệ, đặt bàn.
 
-## Phiên bản và triển khai
-- Phiên bản hiện tại: "`v1.0.0`" (xem chi tiết thay đổi tại `CHANGELOG.md`).
-- Website xuất bản (GitHub Pages): `https://khanhngoc287249-bit.github.io/cafe-website/`
+## 2. Thành viên nhóm
+
+- Phạm Thanh Mai - 25127414
+- Lượng Thị Khánh Ngọc - 25127502
+- Nguyễn Tường Nhi - 25127448
+
+## 3. Các chức năng chính
+
+- **Trang chủ:** Giới thiệu tổng quan về quán cà phê.
+- **Câu chuyện quán:** Giới thiệu câu chuyện và thông tin về quán.
+- **Thực đơn:** Hiển thị các món ăn và đồ uống.
+- **Thư viện ảnh:** Giới thiệu hình ảnh của quán.
+- **Liên hệ:** Cung cấp thông tin liên hệ và biểu mẫu đặt bàn.
+- **Thiết kế tương thích:** Hỗ trợ hiển thị trên nhiều kích thước màn hình.
+
+## 4. Công nghệ sử dụng
+
+- HTML: Xây dựng cấu trúc trang web.
+- CSS: Thiết kế giao diện và bố cục.
+- Git: Quản lý phiên bản mã nguồn.
+- GitHub: Lưu trữ mã nguồn và phối hợp làm việc nhóm.
+- GitHub Pages: Triển khai website trực tuyến.
+
+## 5. Liên kết dự án
+
+- **Kho lưu trữ GitHub:** https://github.com/khanhngoc287249-bit/cafe-website
+- **Website trực tuyến:** https://khanhngoc287249-bit.github.io/cafe-website/
+- **Báo cáo dự án:** [Bổ sung đường dẫn sau khi tạo REPORT.md]
+
