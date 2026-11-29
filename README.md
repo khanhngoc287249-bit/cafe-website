@@ -14,13 +14,12 @@ Website cung cấp thông tin về quán, giới thiệu thực đơn, hình ả
 
 ## 3. Các chức năng chính
 
-- Trang chủ: Giới thiệu tổng quan về quán cà phê.
-- Câu chuyện quán: Giới thiệu câu chuyện và thông tin về quán.
-- Thực đơn: Hiển thị các món ăn và đồ uống.
-- Thư viện ảnh: Giới thiệu hình ảnh của quán.
-- Liên hệ: Cung cấp thông tin liên hệ và biểu mẫu đặt bàn.
-- Thiết kế tương thích: Hỗ trợ hiển thị trên nhiều kích thước màn hình.
-- Điều hướng chung: Thanh điều hướng và chân trang được sử dụng thống nhất trên các trang.
+- **Trang chủ:** Giới thiệu tổng quan về quán cà phê.
+- **Câu chuyện quán:** Giới thiệu câu chuyện và thông tin về quán.
+- **Thực đơn:** Hiển thị các món ăn và đồ uống.
+- **Thư viện ảnh:** Giới thiệu hình ảnh của quán.
+- **Liên hệ:** Cung cấp thông tin liên hệ và biểu mẫu đặt bàn.
+- **Thiết kế tương thích:** Hỗ trợ hiển thị trên nhiều kích thước màn hình.
 
 ## 4. Công nghệ sử dụng
 
@@ -32,6 +31,7 @@ Website cung cấp thông tin về quán, giới thiệu thực đơn, hình ả
 
 ## 5. Liên kết dự án
 
-- Kho lưu trữ GitHub: https://github.com/khanhngoc287249-bit/cafe-website
-- Website trực tuyến: [Bổ sung đường dẫn sau khi triển khai]
-- Báo cáo dự án: [Bổ sung đường dẫn sau khi tạo REPORT.md]
+- **Kho lưu trữ GitHub:** https://github.com/khanhngoc287249-bit/cafe-website
+- **Website trực tuyến:** https://khanhngoc287249-bit.github.io/cafe-website/
+- **Báo cáo dự án:** [Bổ sung đường dẫn sau khi tạo REPORT.md]
+
