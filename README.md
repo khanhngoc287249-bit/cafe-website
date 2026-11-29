@@ -33,5 +33,5 @@ Website cung cấp thông tin về quán, giới thiệu thực đơn, hình ả
 
 - **Kho lưu trữ GitHub:** https://github.com/khanhngoc287249-bit/cafe-website
 - **Website trực tuyến:** https://khanhngoc287249-bit.github.io/cafe-website/
-- **Báo cáo dự án:** [Bổ sung đường dẫn sau khi tạo REPORT.md]
+- **Báo cáo dự án:** [Report](docs/REPORT.md)
 
