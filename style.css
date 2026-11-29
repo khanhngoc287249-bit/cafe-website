@@ -1,0 +1,203 @@
+
+/* =========================
+   1. CÀI ĐẶT CHUNG
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #faf7f2;
+    color: #38291f;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* =========================
+   2. THANH ĐẦU TRANG
+========================= */
+
+header {
+    background-color: #fffaf3;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 1px solid #eadfd2;
+}
+
+header h1 {
+    color: #70452d;
+    font-size: 26px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #594333;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b87945;
+}
+
+/* =========================
+   3. NỘI DUNG CHÍNH
+========================= */
+
+main {
+    width: 84%;
+    max-width: 1200px;
+    margin: 50px auto;
+    min-height: 55vh;
+}
+
+h2 {
+    color: #70452d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #875a3b;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 14px;
+}
+
+/* =========================
+   4. HÌNH ẢNH
+========================= */
+
+main img {
+    border-radius: 14px;
+    margin: 20px 0;
+}
+
+/* =========================
+   5. BIỂU MẪU
+========================= */
+
+form {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    max-width: 600px;
+    box-shadow: 0 5px 25px rgba(70, 45, 25, 0.08);
+    margin-top: 25px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 8px;
+    border: 1px solid #dfd2c4;
+    border-radius: 8px;
+    background: #fffdf9;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #a66e45;
+    box-shadow: 0 0 0 3px rgba(166, 110, 69, 0.12);
+}
+
+button {
+    background-color: #70452d;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #a66e45;
+}
+
+/* =========================
+   6. CHÂN TRANG
+========================= */
+
+footer {
+    background-color: #38291f;
+    color: #f8eee2;
+    padding: 35px 8%;
+    text-align: center;
+}
+
+footer h2 {
+    color: #e6bd91;
+    font-size: 24px;
+}
+
+footer a {
+    color: #e6bd91;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* =========================
+   7. ĐIỆN THOẠI
+========================= */
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    main {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}
